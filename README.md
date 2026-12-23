@@ -1,45 +1,31 @@
-<h1 align="center">Rahul Saini</h1>
-<p align="center"><strong>AI Software Engineer</strong></p>
-<p align="center">Building intelligent applications, from data to deployment.</p>
+# Rahul Saini
 
-<p align="center">
-  <a href="https://rahulsaini-portfolio-sandy.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sainir02/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/RahulSaini02?tab=repositories">Repositories</a>
-</p>
+**Applied AI Engineer** in Irvine, California
 
----
+I build AI agents that let business teams question their own data, and the evaluations that show whether the answers can be trusted.
 
-I build AI applications that connect models, data, and useful software. Over the past **5 years**, my work has spanned cloud development, analytics, and end-to-end AI systems, from RAG pipelines and LLM integrations to APIs and full-stack applications.
+[Portfolio](https://rahulsaini-portfolio-sandy.vercel.app) | [LinkedIn](https://www.linkedin.com/in/sainir02) | [Email](mailto:sainirahul0802@gmail.com)
 
-My focus is on **agent architectures, tool orchestration, and workflow automation**: bringing the pieces together into products people can use.
+[![A plain-English question matched phrase by phrase to a SQL query](nl2sql.png)](https://rahulsaini-portfolio-sandy.vercel.app/work/nl2sql)
 
-### Selected work
+*How my NL2SQL agent reads a question. Illustration with sample data.*
 
-**[GenAI Cookbook](https://github.com/RahulSaini02/gen-ai-cookbook)**
+## Selected work
 
-A collection of technical notes, source code, and hands-on projects across AI and software engineering.
+- **[NL2SQL agent](https://rahulsaini-portfolio-sandy.vercel.app/work/nl2sql)**: turns plain-English questions into SQL on Redshift. Used by more than 30 business users, with answers in minutes instead of weeks. Strands, Bedrock AgentCore, MCP.
+- **[Vehicle onboarding](https://rahulsaini-portfolio-sandy.vercel.app/work/vehicle-onboarding)**: matches 100 to 500 vehicles a week to dealers by distance and capacity. Assignment dropped from days to hours. Step Functions, Lambda, Python.
+- **[FinanceOS](https://rahulsaini-portfolio-sandy.vercel.app/work/financeos)**: a personal finance platform with a Claude-powered assistant that asks before it moves money. Built and deployed in 10 days. Next.js, Supabase, Claude API.
+- **[AI newsletter agent](https://rahulsaini-portfolio-sandy.vercel.app/work/newsletter-agent)**: searches the week's AI news, drops opinion and duplicates, and emails a short briefing. n8n, GPT-5.1, Tavily.
 
-**[Engineering Portfolio](https://rahulsaini-portfolio-sandy.vercel.app/)**
+The first two are client work, so the code is private. The case studies explain how they work.
 
-Explore my projects, experience, and approach to building AI applications.
+## Code you can read
 
+- [gen-ai-cookbook](https://github.com/RahulSaini02/gen-ai-cookbook): notes, code and projects from learning generative AI
+- [n8n-workflows](https://github.com/RahulSaini02/n8n-workflows): automation workflows, including the newsletter agent
+- [aws-bedrock-rag-chatbot](https://github.com/RahulSaini02/aws-bedrock-rag-chatbot): a RAG chatbot on Amazon Bedrock and Next.js
+- [crm-data-warehouse-analytics](https://github.com/RahulSaini02/crm-data-warehouse-analytics): a PostgreSQL data warehouse with Tableau dashboards
 
-### What I work with
+## Background
 
-| Area | Tools & technologies |
-| :--- | :--- |
-| AI & agents | RAG · LLM applications · Strands · AgentCore |
-| Applications | Python · TypeScript · FastAPI · React · Next.js · Node.js |
-| Cloud & delivery | AWS · Docker · GitHub Actions |
-| Data & analytics | SQL · Pandas · NumPy · Redshift · Tableau · Power BI |
-
-### Background
-
-Master’s in **Data Science**, University of Alabama at Birmingham · 2025
-
-Experience in **business intelligence and cloud development** at Tata Consultancy Services.
-
----
-
-Interested in AI systems, developer tools, or a project we could build together? [Let’s connect.](https://www.linkedin.com/in/sainir02/)
+AI/ML Engineer at Tata Consultancy Services, with five years across AI, data engineering, analytics and cloud. MS in Data Science, University of Alabama at Birmingham, 2025. AWS Certified AI Practitioner.
